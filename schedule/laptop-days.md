@@ -2,6 +2,8 @@
 
 On these days the Social Media Manager schedules posts in Meta Business Suite from Kypros's Chrome (laptop on, Chrome signed in to Facebook). Meta Business Suite takes posts and Reels up to 75 days ahead, Instagram Stories only up to 29 days ahead, so there are two sessions a month. If a session is missed, the Zapier backup publishes the missing items on their day (see status.md).
 
+Kypros is warned the evening before at 20:30, by phone notification.
+
 One line per day: date – reason.
 
 2026-12-31 – Finish January if not done on 30/12: posts and Reels 3–31/1, Stories 3–27/1
