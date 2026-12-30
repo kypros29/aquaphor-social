@@ -11,18 +11,18 @@ Which posts are scheduled natively in Meta Business Suite (no Zapier), and check
 |---|---|---|---|---|---|
 | 2027-01-01 | POST | yes (Facebook) | no (Zapier) | no (Zapier) | Facebook post scheduled before 30/12 |
 | 2027-01-03 | REEL | yes | yes | yes | SMM, 30/12/2026 19:33 |
-| 2027-01-05 | CAROUSEL 5 | no | no | no | |
-| 2027-01-07 | POST | no | no | no | |
-| 2027-01-09 | REEL | no | no | no | |
-| 2027-01-11 | POST | no | no | no | |
-| 2027-01-13 | CAROUSEL 5 | no | no | no | |
-| 2027-01-15 | REEL | no | no | no | |
-| 2027-01-17 | POST | no | no | no | |
-| 2027-01-19 | CAROUSEL 6 | no | no | no | |
-| 2027-01-21 | REEL | no | no | no | |
-| 2027-01-23 | POST | no | no | no | |
-| 2027-01-25 | CAROUSEL 6 | no | no | no | |
-| 2027-01-27 | REEL | no | no | no | |
+| 2027-01-05 | CAROUSEL 5 | yes | yes | yes | SMM, 30/12/2026 20:08 |
+| 2027-01-07 | POST | yes | yes | yes | SMM, 30/12/2026 20:08 |
+| 2027-01-09 | REEL | yes | yes | yes | SMM, 30/12/2026 20:08 |
+| 2027-01-11 | POST | yes | yes | yes | SMM, 30/12/2026 20:08 |
+| 2027-01-13 | CAROUSEL 5 | yes | yes | yes | SMM, 30/12/2026 20:08 |
+| 2027-01-15 | REEL | yes | yes | yes | SMM, 30/12/2026 20:08 |
+| 2027-01-17 | POST | yes | yes | yes | SMM, 30/12/2026 20:08 |
+| 2027-01-19 | CAROUSEL 6 | yes | yes | yes | SMM, 30/12/2026 20:08 |
+| 2027-01-21 | REEL | yes | yes | yes | SMM, 30/12/2026 20:08 |
+| 2027-01-23 | POST | yes | yes | yes | SMM, 30/12/2026 20:08 |
+| 2027-01-25 | CAROUSEL 6 | yes | yes | yes | SMM, 30/12/2026 20:08 |
+| 2027-01-27 | REEL | yes | yes | yes | SMM, 30/12/2026 20:08 |
 | 2027-01-29 | POST | no | no | no | |
 | 2027-01-31 | POST | no | no | no | |
 
