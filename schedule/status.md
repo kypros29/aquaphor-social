@@ -30,4 +30,4 @@ Which posts are scheduled natively in Meta Business Suite (no Zapier), and check
 
 | Date | What | Platforms | Note |
 |---|---|---|---|
-| 2027-01-08 19:00 | Reel «Πάλι άλατα;» (AI scenes) | Facebook, Instagram, TikTok | Scheduled 30/12/2026 with Kypros's yes, AI label on |
+| 2027-01-08 19:00 | Reel «Πάλι άλατα;» (AI scenes) | Facebook, Instagram, TikTok | Swapped 31/12/2026 to the version with English subtitles (v3), with Kypros's yes; one per platform, checked. AI label: confirmed on TikTok, set on Facebook at creation, set on Instagram but its edit screen cannot show it (check after it publishes). Old Facebook copy is in Drafts, not scheduled |
