@@ -9,7 +9,7 @@ Which posts are scheduled natively in Meta Business Suite (no Zapier), and check
 
 | Date | Type | Facebook | Instagram | IG Story | Checked |
 |---|---|---|---|---|---|
-| 2027-01-01 | POST | yes (Facebook) | no (Zapier) | no (Zapier) | Facebook post scheduled before 30/12 |
+| 2027-01-01 | POST | yes (Facebook) | yes (Zapier 10:59) | yes (Zapier 10:59) | Facebook post scheduled before 30/12 |
 | 2027-01-03 | REEL | yes | yes | yes | SMM, 30/12/2026 19:33 |
 | 2027-01-05 | CAROUSEL 5 | yes | yes | yes | SMM, 30/12/2026 20:08 |
 | 2027-01-07 | POST | yes | yes | yes | SMM, 30/12/2026 20:08 |
